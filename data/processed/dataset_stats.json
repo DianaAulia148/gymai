@@ -1,0 +1,16 @@
+{
+  "total_videos": 300,
+  "total_sequences": 6634,
+  "labels": {
+    "bench_press": 390,
+    "lat_pulldown": 549,
+    "leg_extension": 689,
+    "no_pose": 686,
+    "pull_up": 720,
+    "push-up": 688,
+    "russian_twist": 750,
+    "shoulder_press": 749,
+    "squat": 672,
+    "t_bar_row": 741
+  }
+}

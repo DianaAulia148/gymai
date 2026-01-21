@@ -1,0 +1,6 @@
+{
+  "timesteps": 20,
+  "features": 103,
+  "threshold": 0.5977251529693604,
+  "note": "Final stabilized: label smoothing 0.03, threshold 0.55-0.60, minor class augment factor 2, moderate dropout, class_weight adjusted"
+}

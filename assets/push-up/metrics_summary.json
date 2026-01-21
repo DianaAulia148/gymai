@@ -1,0 +1,10 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "roc_auc": 1.0,
+  "baseline_accuracy": 0.5116959064327485,
+  "threshold": 0.7,
+  "num_samples": 342
+}
